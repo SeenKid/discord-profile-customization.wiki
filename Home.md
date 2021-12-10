@@ -1,5 +1,3 @@
 # Welcome to the discord-profile-customisation wiki!
 
-## How to use our repo ?
-
-**You just need to go into the files and copy/paste what you like**
+## 🛑 This wiki will be French. If needed, you can translate it or directly ask for help on our discord. 🛑
