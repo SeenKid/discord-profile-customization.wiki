@@ -1,2 +1,24 @@
-[Accueil](https://github.com/SeenKid/discord-profile-customization/wiki)
-[About-me / à propos](https://github.com/SeenKid/discord-profile-customization/wiki/%22About-Me%22-%7C-%22%C3%80-propos%22)
+<a href="https://github.com/SeenKid/discord-profile-customization"> 
+  <img src="https://img.shields.io/github/downloads/SeenKid/discord-profile-customization/total?color=blue&style=flat-square">
+  </img>
+</a>
+<a href="https://github.com/SeenKid/discord-profile-customization"> 
+  <img src="https://img.shields.io/github/languages/code-size/Seenkid/discord-profile-customization?style=flat-square">
+  </img>
+</a>
+<a href="https://github.com/SeenKid/discord-profile-customization"> 
+  <img src="https://img.shields.io/github/stars/Seenkid/discord-profile-customization?style=flat-square">
+  </img>
+</a>
+<a href="https://github.com/SeenKid/discord-profile-customization"> 
+  <img src="https://img.shields.io/github/forks/Seenkid/discord-profile-customization?style=flat-square">
+  </img>
+</a>
+<a href="https://github.com/SeenKid/discord-profile-customization"> 
+  <img src="https://img.shields.io/github/commit-activity/m/Seenkid/discord-profile-customization?style=flat-square">
+  </img>
+</a>
+<img src="https://visitor-badge.glitch.me/badge?page_id=SeenKid.discord-profile-customisation" />
+
+# [Accueil](https://github.com/SeenKid/discord-profile-customization/wiki)
+# [About-me / à propos](https://github.com/SeenKid/discord-profile-customization/wiki/%22About-Me%22-%7C-%22%C3%80-propos%22)
