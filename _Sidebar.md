@@ -28,4 +28,5 @@
 ### [Styling](https://github.com/SeenKid/discord-profile-customization/wiki/Styling)
 
 ## French 
+### [Accueil](https://github.com/SeenKid/discord-profile-customization/wiki/Accueil)
 ### [A propos](https://github.com/SeenKid/discord-profile-customization/wiki/%C3%80-propos)
