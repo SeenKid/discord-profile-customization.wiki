@@ -1,4 +1,4 @@
-# Styling & formating for your about-me
+# Styling & formating On discord 
 
 ## Default Styles
 
