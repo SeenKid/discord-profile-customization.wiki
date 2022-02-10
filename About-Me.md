@@ -1,4 +1,4 @@
-# Comment utiliser la section "About Me" | "À propos"
+# How to use the about-me section ? 
 
 ## Flags
 To use the flags, there is nothing simpler. Go to [Flags](https://github.com/seenkid/discord-profile-customization/about-me/templates/flags/)
